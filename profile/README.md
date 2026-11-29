@@ -12,6 +12,7 @@ each one rebuilt so that every action is a key press away.
 |---|---|---|---|
 | 💬 | **[TG9](https://github.com/NineTailsFlip/tg9)** | Telegram on 9 keys, an unofficial client built on [TDLib](https://github.com/tdlib/td): chats, voice messages, photos and videos, notifications without Google push | [0.1.3](https://github.com/NineTailsFlip/tg9/releases/latest) |
 | 🖼 | **[G9](https://github.com/NineTailsFlip/g9)** | Gallery: photos and videos by day and by folder, zoom, video playback, share, trash | [0.1.1](https://github.com/NineTailsFlip/g9/releases/latest) |
+| 📝 | **[O9](https://github.com/NineTailsFlip/o9)** | Notes: reads an Obsidian vault — links, backlinks, tags, embeds, callouts, tables; read-only | [0.1.0](https://github.com/NineTailsFlip/o9/releases/latest) |
 | ⌨️ | **[K9](https://github.com/NineTailsFlip/k9)** | Keyboard: T9 in 50+ languages, a fork of [Traditional T9](https://github.com/sspanak/tt9) with its settings in the Nine look | [66.0](https://github.com/NineTailsFlip/k9/releases/latest) |
 
 ### The Nine suite, forked
