@@ -9,9 +9,12 @@ Every NineTailsFlip app is built and released by the same workflow,
 | Push to `main`, pull request | Unit tests, lint, and a debug APK, which you can download from the run's artifacts |
 | Tag `v<versionName>` | The same, then a release build signed with the organization key, published as a GitHub Release with the APKs and an `update.json` |
 
-The apps read `update.json` from their latest release once a day, through `nine-core/update`.
-When there is a newer `versionCode`, they offer the update on their main screen. People can turn
-this off in Settings → Updates.
+The apps don't update themselves. Each declares its repository in its manifest
+(`<meta-data android:name="nine.update.repo" android:value="NineTailsFlip/<app>" />`), and the
+phone's Settings → Updates (settings9, through `nine-core/update`'s `NineUpdates`) reads
+`update.json` from every such app's latest release: a newer `versionCode` shows in its list, and
+Settings installs it without a prompt where it holds `INSTALL_PACKAGES` (our LineageOS), notifies,
+or installs it by itself, as set there.
 
 ## Once: the signing key
 
